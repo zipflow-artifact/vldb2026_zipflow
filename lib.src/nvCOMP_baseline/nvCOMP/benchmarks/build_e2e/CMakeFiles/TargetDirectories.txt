@@ -1,0 +1,15 @@
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_ans_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_bitcomp_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_cascaded_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_deflate_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_gdeflate_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_hlif.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_lz4_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_snappy_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/benchmark_zstd_chunked.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/edit_cache.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/rebuild_cache.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/list_install_components.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/install.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/install/local.dir
+/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/CMakeFiles/install/strip.dir

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvCOMP_baseline/nvCOMP/benchmarks/build_e2e/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,9 @@
+S_COMMENT_dict.npy
+PS_PARTKEY.npy
+PS_SUPPKEY.npy
+S_SUPPKEY.npy
+S_COMMENT_codes.npy
+P_PARTKEY.npy
+P_BRAND.npy
+P_TYPE.npy
+P_SIZE.npy

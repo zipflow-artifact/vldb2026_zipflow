@@ -1,0 +1,132 @@
+TPC-H Q1
+DuckDB: median end-to-end query time: 0.9032977819442749
+DuckDB: mean end-to-end query time: 0.9029117584228515
+DuckDB: min end-to-end query time: 0.8999466896057129
+DuckDB: max end-to-end query time: 0.9051480293273926
+
+TPC-H Q2
+DuckDB: median end-to-end query time: 0.16853368282318115
+DuckDB: mean end-to-end query time: 0.16643776893615722
+DuckDB: min end-to-end query time: 0.15651893615722656
+DuckDB: max end-to-end query time: 0.1700601577758789
+
+TPC-H Q3
+DuckDB: median end-to-end query time: 0.5117456912994385
+DuckDB: mean end-to-end query time: 0.5123447895050048
+DuckDB: min end-to-end query time: 0.5082724094390869
+DuckDB: max end-to-end query time: 0.517181396484375
+
+TPC-H Q4
+DuckDB: median end-to-end query time: 0.45736515522003174
+DuckDB: mean end-to-end query time: 0.45748589038848875
+DuckDB: min end-to-end query time: 0.4497711658477783
+DuckDB: max end-to-end query time: 0.4679689407348633
+
+TPC-H Q5
+DuckDB: median end-to-end query time: 0.5323489904403687
+DuckDB: mean end-to-end query time: 0.5344333410263061
+DuckDB: min end-to-end query time: 0.5211336612701416
+DuckDB: max end-to-end query time: 0.5587489604949951
+
+TPC-H Q6
+DuckDB: median end-to-end query time: 0.15873956680297852
+DuckDB: mean end-to-end query time: 0.16032035350799562
+DuckDB: min end-to-end query time: 0.1563122272491455
+DuckDB: max end-to-end query time: 0.16712474822998047
+
+TPC-H Q7
+DuckDB: median end-to-end query time: 0.580929160118103
+DuckDB: mean end-to-end query time: 0.5814150333404541
+DuckDB: min end-to-end query time: 0.5760858058929443
+DuckDB: max end-to-end query time: 0.5897822380065918
+
+TPC-H Q8
+DuckDB: median end-to-end query time: 0.578126072883606
+DuckDB: mean end-to-end query time: 0.5821084976196289
+DuckDB: min end-to-end query time: 0.5735082626342773
+DuckDB: max end-to-end query time: 0.6016979217529297
+
+TPC-H Q9
+DuckDB: median end-to-end query time: 1.776291012763977
+DuckDB: mean end-to-end query time: 1.7805722951889038
+DuckDB: min end-to-end query time: 1.7487266063690186
+DuckDB: max end-to-end query time: 1.8340256214141846
+
+TPC-H Q10
+DuckDB: median end-to-end query time: 0.8686962127685547
+DuckDB: mean end-to-end query time: 0.8695720911026001
+DuckDB: min end-to-end query time: 0.8608980178833008
+DuckDB: max end-to-end query time: 0.8803634643554688
+
+TPC-H Q11
+DuckDB: median end-to-end query time: 0.11270177364349365
+DuckDB: mean end-to-end query time: 0.11511330604553223
+DuckDB: min end-to-end query time: 0.10749006271362305
+DuckDB: max end-to-end query time: 0.1266331672668457
+
+TPC-H Q12
+DuckDB: median end-to-end query time: 0.5468320846557617
+DuckDB: mean end-to-end query time: 0.5491192579269409
+DuckDB: min end-to-end query time: 0.5387325286865234
+DuckDB: max end-to-end query time: 0.5697512626647949
+
+TPC-H Q13
+DuckDB: median end-to-end query time: 1.4122952222824097
+DuckDB: mean end-to-end query time: 1.4148845195770263
+DuckDB: min end-to-end query time: 1.4027478694915771
+DuckDB: max end-to-end query time: 1.4460029602050781
+
+TPC-H Q14
+DuckDB: median end-to-end query time: 0.4441331624984741
+DuckDB: mean end-to-end query time: 0.4452784299850464
+DuckDB: min end-to-end query time: 0.44149160385131836
+DuckDB: max end-to-end query time: 0.4539039134979248
+
+TPC-H Q15
+DuckDB: median end-to-end query time: 0.6331344842910767
+DuckDB: mean end-to-end query time: 0.6384623527526856
+DuckDB: min end-to-end query time: 0.6292822360992432
+DuckDB: max end-to-end query time: 0.6692836284637451
+
+TPC-H Q16
+DuckDB: median end-to-end query time: 0.2974458932876587
+DuckDB: mean end-to-end query time: 0.29882981777191164
+DuckDB: min end-to-end query time: 0.2958498001098633
+DuckDB: max end-to-end query time: 0.30496668815612793
+
+TPC-H Q17
+DuckDB: median end-to-end query time: 0.7175896167755127
+DuckDB: mean end-to-end query time: 0.7177646875381469
+DuckDB: min end-to-end query time: 0.7096602916717529
+DuckDB: max end-to-end query time: 0.7278585433959961
+
+TPC-H Q18
+DuckDB: median end-to-end query time: 1.4667341709136963
+DuckDB: mean end-to-end query time: 1.4649770736694336
+DuckDB: min end-to-end query time: 1.4466438293457031
+DuckDB: max end-to-end query time: 1.4854130744934082
+
+TPC-H Q19
+DuckDB: median end-to-end query time: 0.9167287349700928
+DuckDB: mean end-to-end query time: 0.9184930562973023
+DuckDB: min end-to-end query time: 0.9081077575683594
+DuckDB: max end-to-end query time: 0.9329829216003418
+
+TPC-H Q20
+DuckDB: median end-to-end query time: 0.5704293251037598
+DuckDB: mean end-to-end query time: 0.5737431526184082
+DuckDB: min end-to-end query time: 0.5611681938171387
+DuckDB: max end-to-end query time: 0.5974524021148682
+
+TPC-H Q21
+DuckDB: median end-to-end query time: 1.712307095527649
+DuckDB: mean end-to-end query time: 1.7121084690093995
+DuckDB: min end-to-end query time: 1.6861138343811035
+DuckDB: max end-to-end query time: 1.7342453002929688
+
+TPC-H Q22
+DuckDB: median end-to-end query time: 0.30784058570861816
+DuckDB: mean end-to-end query time: 0.3096213102340698
+DuckDB: min end-to-end query time: 0.3035762310028076
+DuckDB: max end-to-end query time: 0.3199930191040039
+

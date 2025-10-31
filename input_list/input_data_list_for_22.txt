@@ -1,0 +1,5 @@
+C_PHONE_dict.npy
+C_CUSTKEY.npy
+C_PHONE.npy
+C_ACCTBAL.npy
+O_CUSTKEY.npy

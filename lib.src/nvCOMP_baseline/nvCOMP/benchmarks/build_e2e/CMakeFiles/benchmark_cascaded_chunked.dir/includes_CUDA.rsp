@@ -1,0 +1,1 @@
+-I/include -isystem /srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvcomp/include -isystem "/usr/local/cuda/targets/x86_64-linux/include"

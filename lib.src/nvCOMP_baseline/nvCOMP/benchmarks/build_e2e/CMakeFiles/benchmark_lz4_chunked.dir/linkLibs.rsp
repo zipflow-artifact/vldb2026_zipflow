@@ -1,0 +1,1 @@
+ -Wl,-rpath,/srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvcomp/lib: /srv/sql_nfs/gwangooyeo/tpch_compression/lib/nvcomp/lib/libnvcomp.so.4.0.1.0 "/usr/local/cuda-12.1/targets/x86_64-linux/lib/libcudart_static.a" "/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so" -ldl "/usr/lib/x86_64-linux-gnu/librt.a" -lcudadevrt -lcudart_static -lrt -lpthread -ldl 

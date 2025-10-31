@@ -1,0 +1,1 @@
+python3 -m pip install duckdb==1.4.1

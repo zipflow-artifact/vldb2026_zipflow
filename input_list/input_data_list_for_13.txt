@@ -1,0 +1,4 @@
+O_COMMENT_dict.npy
+C_CUSTKEY.npy
+O_CUSTKEY.npy
+O_COMMENT_codes.npy
