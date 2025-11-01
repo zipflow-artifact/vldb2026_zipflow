@@ -25,6 +25,7 @@ def memory_stats():
     print(torch.cuda.memory_allocated()/1024**2)
     print(torch.cuda.memory_reserved()/1024**2)
 
+zipflow.export(ir='decomp_float2int[N].set((data[N].cast(`float64`)/ 100.0))', inputs=['data=int64[M]', 'decomp_float2int=float64[N]'])
 zipflow.export(ir='compress_f64_to_i4[N / 8] +=! (data[N] * 100 + 1e-6).int32() << ((N % 8) * 4)', inputs=['data=float64[N]', 'compress_f64_to_i4=int32[M]'])
 zipflow.export(ir='decomp_float2int_l_discount[N].set((((data[N / 8] >> ((N % 8) * 4)) & 15).cast(`float64`)/ 100.0))', inputs=['data=int32[M]', 'decomp_float2int_l_discount=float64[N]'])
 zipflow.export(ir='compress_input3_b4[(N / 8)] +=! (data[N] & 15) << ((N % 8)*4)', inputs=['data=int32[N]', 'compress_input3_b4=int32[M]'])
